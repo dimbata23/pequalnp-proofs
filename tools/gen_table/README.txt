@@ -15,4 +15,5 @@ decide +kernel over all 2^n inputs. Statement kept verbatim.
 
 Measured (lake env lean -j3, nice 19): accepted L_meta_9921 statement (6 inputs, 14 gates, 3 NOT):
 1.8 s, 3.1 GB peak; synthetic 7 inputs, 8 gates: 1.9 s, 3.2 GB peak. SAT time grows fast with k:
-about 2 s at k = 8, minutes at k = 14 and up.
+measured end to end (truth table + SAT, one core): 2.5 s for 7 inputs at k = 8, 45 s for
+6 inputs at k = 14; harder tables or larger k can take much longer (use --secs).
